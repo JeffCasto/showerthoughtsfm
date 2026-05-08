@@ -15,7 +15,7 @@
     "@heroicons/react": "^2.1.1",
     "@types/react-dom": "^19.1.7",
     "@vercel/edge-config": "latest",
-    "axios": "^1.6.8",
+    "axios": "^1.15.2",
     "clsx": "^2.1.0",
     "dotenv": "^16.4.5",
     "elevenlabs-js": "^1.2.6",
